@@ -1,3 +1,7 @@
+# Latest Update
+Verifying encryption and SLBs
+
+
 # Sonar branch samples
 
 A small Java 17 project with JUnit tests and JaCoCo coverage. GitHub Actions
